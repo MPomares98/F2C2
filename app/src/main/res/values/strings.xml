@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Actividad</string>
+    <string name="txt_configuracion">Configuración</string>
+    <string name="txt_bienvenida">Bienvenido</string>
+    <string name="btn_iniciar">Iniciar</string>
+    <string name="menu_espanol">Español</string>
+    <string name="menu_ingles">English</string>
+    <string name="menu_info">Información</string>
+    <string name="menu_salir">Salir</string>
+    <string name="info_estudiante">Estudiante: Marco Pomares</string>
+    <string name="info_version">Versión: 1.0</string>
+</resources>
